@@ -1,36 +1,42 @@
 {
   "name": "worker-lib",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "main": "./dist/cjs/index.js",
   "types": "./dist/cjs/index.d.ts",
   "exports": {
     ".": {
       "browser": {
         "types": "./dist/cjs/index.d.ts",
+        "import": "./dist/esm/index.js",
         "require": "./dist/cjs/index.js",
-        "import": "./dist/esm/index.js"
+        "default": "./dist/esm/index.js"
       },
       "node": {
-        "type": "./dist/cjs/node.d.ts",
-        "default": "./dist/cjs/node.js",
-        "import": "./dist/esm/node.js"
+        "types": "./dist/cjs/node.d.ts",
+        "import": "./dist/esm/node.js",
+        "require": "./dist/cjs/node.js",
+        "default": "./dist/cjs/node.js"
       },
       "default": {
         "types": "./dist/cjs/index.d.ts",
+        "import": "./dist/esm/index.js",
         "require": "./dist/cjs/index.js",
-        "import": "./dist/esm/index.js"
+        "default": "./dist/esm/index.js"
       }
     },
     "./web-worker": {
       "types": "./dist/cjs/index.d.ts",
+      "import": "./dist/esm/index.js",
       "require": "./dist/cjs/index.js",
-      "import": "./dist/esm/index.js"
+      "default": "./dist/esm/index.js"
     },
     "./node": {
-      "type": "./dist/cjs/node.d.ts",
-      "default": "./dist/cjs/node.js",
-      "import": "./dist/esm/node.js"
-    }
+      "types": "./dist/cjs/node.d.ts",
+      "import": "./dist/esm/node.js",
+      "require": "./dist/cjs/node.js",
+      "default": "./dist/cjs/node.js"
+    },
+    "./package.json": "./package.json"
   },
   "typesVersions": {
     "*": {

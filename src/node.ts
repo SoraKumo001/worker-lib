@@ -1,6 +1,6 @@
 import { parentPort, Worker as WorkerNode } from "node:worker_threads";
-import { WorkerType, UniversalWorker } from "./common";
-import { createWorkerPool, initUniversalWorker } from "./pool";
+import { WorkerType, UniversalWorker } from "./common.js";
+import { createWorkerPool, initUniversalWorker } from "./pool.js";
 
 export { Worker } from "node:worker_threads";
 

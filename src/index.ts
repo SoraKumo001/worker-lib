@@ -1,5 +1,5 @@
-import { WorkerType, UniversalWorker } from "./common";
-import { createWorkerPool, initUniversalWorker } from "./pool";
+import { WorkerType, UniversalWorker } from "./common.js";
+import { createWorkerPool, initUniversalWorker } from "./pool.js";
 
 const w = Worker;
 export { w as Worker };

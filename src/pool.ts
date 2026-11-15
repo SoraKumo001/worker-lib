@@ -6,7 +6,7 @@ import {
   createRegistry,
   getTransferables,
   isPlaceholder,
-} from "./common";
+} from "./common.js";
 
 let requestIdCounter = 0;
 
